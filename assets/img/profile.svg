@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#162230"/><stop offset="1" stop-color="#0b1118"/></linearGradient></defs>
-  <rect width="600" height="800" fill="url(#g)"/>
-  <circle cx="300" cy="320" r="110" fill="none" stroke="#91d400" stroke-width="3" opacity=".6"/>
-  <text x="300" y="360" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="110" fill="#91d400">AA</text>
-  <text x="300" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="3" fill="#cfd8e3">REPLACE WITH YOUR PHOTO</text>
-  <text x="300" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#7d8a99">assets/img/profile.svg</text>
-</svg>

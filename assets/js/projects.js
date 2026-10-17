@@ -64,5 +64,25 @@ window.PORTFOLIO_PROJECTS = [
     ],
     scope: "IP CCTV camera design for university spaces, including a seated lecture hall covered with Hanwha dome cameras on the corners and sides.",
     responsibilities: "Designed the camera layout and coverage in a camera design tool, verified lens selection, mounting height, and pixel density against the target, and documented the design for the drawings and BOQ."
+  },
+
+{
+    id: "amro ",
+    category: "cctv",
+    title: "sara7a",
+    location: "LC Zone",
+    role: "CCTV Design Engineer",
+    subtitle: "University Facility | CCTV System",
+    images: [
+      "assets/img/projects/sadat-university/1.jpg"
+    ],
+    systems: [
+      "hikvision CCTV",
+      "Camera Layout",
+      "DORI & Pixel Density",
+      "NVR Sizing"
+    ],
+    scope: "IP CCTV camera design for university spaces, including a seated lecture hall covered with Hanwha dome cameras on the corners and sides.",
+    responsibilities: "Designed the camera layout and coverage in a camera design tool, verified lens selection, mounting height, and pixel density against the target, and documented the design for the drawings and BOQ."
   }
 ];

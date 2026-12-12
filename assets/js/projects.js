@@ -111,7 +111,7 @@ window.PORTFOLIO_PROJECTS = [
     role: "CCTV Design Engineer",
     subtitle: "University Facility | CCTV System",
     images: [
-      "assets/img/projects/sadat-university/1.svg"
+      "assets/img/projects/sadat-university/1.jpg"
     ],
     systems: [
       "Hanwha CCTV",

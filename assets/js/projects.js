@@ -75,23 +75,17 @@ window.PORTFOLIO_PROJECTS = [
     quotation: "Revised the quotation based on voltage drop calculations."
   },
   {
-    id: "presales-quotations",
+    id: "presales-fire-alarm",
     category: "fire-alarm",
-    title: "Presales Quotations",
+    title: "Fire Alarm Presales",
     location: "LC Zone",
     role: "Presales & Quotations",
-    subtitle: "Fire Alarm and Public Address | 8 Quotations",
+    subtitle: "Fire Alarm | 7 Quotations",
     images: [
-      "assets/img/projects/presales-quotations/1.svg"
+      "assets/img/projects/presales-fire-alarm/1.svg"
     ],
-    systems: [
-      "Fire Alarm",
-      "Public Address",
-      "Take-off",
-      "BOQ",
-      "Pricing"
-    ],
-    scope: "Presales quotations for 8 projects across Fire Alarm and Public Address systems.",
+    systems: ["Fire Alarm", "Take-off", "BOQ", "Pricing"],
+    scope: "Fire alarm presales quotations for hotel, hospital, mosque, mall, and building projects.",
     responsibilities: "Did the quantity take-off, prepared the BOQ and the pricing, and adjusted the BOQ to the best solution so that each offer goes out at the best price.",
     quotations: [
       { name: "Marlin Inn Hotel", system: "Fire Alarm" },
@@ -100,8 +94,7 @@ window.PORTFOLIO_PROJECTS = [
       { name: "National Bank of Egypt Hospital", system: "Fire Alarm" },
       { name: "Bue New Building", system: "Fire Alarm" },
       { name: "Tiffany Mall", system: "Fire Alarm" },
-      { name: "Masar", system: "Fire Alarm + PA" },
-      { name: "Saray Mosque", system: "Public Address" }
+      { name: "Masar", system: "Fire Alarm" }
     ]
   },
   {
@@ -127,6 +120,24 @@ window.PORTFOLIO_PROJECTS = [
     responsibilities: "Designed the speaker layout and coverage plan in AutoCAD in two versions, TOA (analog) and Zenitel (IP), and compared them on every aspect to choose the best solution. Selected the speakers and prepared the BOQ."
   },
   {
+    id: "presales-public-address",
+    category: "pa",
+    title: "Public Address Presales",
+    location: "LC Zone",
+    role: "Presales & Quotations",
+    subtitle: "Public Address | 2 Quotations",
+    images: [
+      "assets/img/projects/presales-public-address/1.svg"
+    ],
+    systems: ["Public Address", "Take-off", "BOQ", "Pricing"],
+    scope: "Public address presales quotations for mosque and building projects.",
+    responsibilities: "Did the quantity take-off, prepared the BOQ and the pricing, and adjusted the BOQ to the best solution so that each offer goes out at the best price.",
+    quotations: [
+      { name: "Saray Mosque", system: "Public Address" },
+      { name: "Masar", system: "Public Address" }
+    ]
+  },
+  {
     id: "sadat-university",
     category: "cctv",
     title: "Sadat University",
@@ -145,5 +156,35 @@ window.PORTFOLIO_PROJECTS = [
     ],
     scope: "IP CCTV system for a university facility with Hikvision cameras, including a large seated hall, with a heat map and coverage study of the space.",
     responsibilities: "Did the heat map and coverage study for the Hikvision cameras, prepared the AutoCAD shop drawings of the cameras with all the connections, and chose the best connection solution. Calculated the NVR and the SATA storage, and did the camera quantity take-off."
+  },
+  {
+    id: "presales-cctv",
+    category: "cctv",
+    title: "CCTV Presales",
+    location: "LC Zone",
+    role: "Presales & Quotations",
+    subtitle: "CCTV | Take-off, BOQ, Quotations",
+    images: [
+      "assets/img/projects/presales-cctv/1.svg"
+    ],
+    systems: ["CCTV", "Camera Take-off", "BOQ", "Pricing"],
+    scope: "Presales for CCTV systems: camera quantity take-off, BOQ, and quotations.",
+    responsibilities: "Did the quantity take-off, prepared the BOQ and the pricing, and adjusted the BOQ to the best solution so that each offer goes out at the best price.",
+    quotation: "Presales quotations for CCTV systems, adjusted to the best solution at the best price."
+  },
+  {
+    id: "presales-data",
+    category: "data",
+    title: "Data Presales",
+    location: "LC Zone",
+    role: "Presales & Quotations",
+    subtitle: "Data | Take-off, BOQ, Quotations",
+    images: [
+      "assets/img/projects/presales-data/1.svg"
+    ],
+    systems: ["Data", "Quantity Take-off", "BOQ", "Pricing"],
+    scope: "Presales for Data systems: quantity take-off, BOQ, and quotations.",
+    responsibilities: "Did the quantity take-off, prepared the BOQ and the pricing, and adjusted the BOQ to the best solution so that each offer goes out at the best price.",
+    quotation: "Presales quotations for Data systems, adjusted to the best solution at the best price."
   }
 ];

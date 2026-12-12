@@ -5,7 +5,7 @@
   const certifications = Array.isArray(window.PORTFOLIO_CERTIFICATIONS) ? window.PORTFOLIO_CERTIFICATIONS : [];
   const grid = document.getElementById("project-grid");
   const projectsToggle = document.getElementById("projects-toggle");
-  const PROJECTS_INITIAL_LIMIT = 8;
+  const PROJECTS_INITIAL_LIMIT = 12;
   let currentProjectFilter = "all";
   let showAllProjects = false;
   const certificationGrid = document.getElementById("certification-grid");
@@ -29,7 +29,8 @@
   const CATEGORY_LABELS = {
     "fire-alarm": "Fire Alarm Projects",
     "pa": "Public Address Projects",
-    "cctv": "CCTV Projects"
+    "cctv": "CCTV Projects",
+    "data": "Data Projects"
   };
 
   let currentProjectImages = [];

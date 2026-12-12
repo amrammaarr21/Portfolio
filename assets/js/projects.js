@@ -4,7 +4,6 @@
   2. Put the photos inside it (1.jpg, 2.jpg, ...). The first image is the cover.
   3. Copy one block below, paste it at the end of the list, and edit the text.
   category must be one of: "fire-alarm", "pa", "cctv"
-  (To add a new category, also add a filter button in index.html and a label in app.js > CATEGORY_LABELS)
 */
 window.PORTFOLIO_PROJECTS = [
   {
@@ -13,18 +12,76 @@ window.PORTFOLIO_PROJECTS = [
     title: "Golden Gate",
     location: "LC Zone",
     role: "Technical & Shop Drawing Engineer",
-    subtitle: "Mixed-Use Development | Fire Alarm System",
+    subtitle: "Very Large Multi-Building Project | Fire Alarm",
     images: [
-      "assets/img/projects/golden-gate/1.jpg"
+      "assets/img/projects/golden-gate/1.jpg",
+      "assets/img/projects/golden-gate/2.jpg"
     ],
     systems: [
       "Simplex Fire Alarm",
       "Shop Drawings",
       "Riser Diagrams",
-      "BOQ & Take-off"
+      "Site Survey"
     ],
-    scope: "Addressable Simplex fire alarm system for a mixed-use development, covering device layouts, riser diagrams, network architecture, and the bill of quantities.",
-    responsibilities: "Prepared the technical and shop drawing package from the system integrator side: device layouts, riser diagram, device labeling and numbering, and quantity take-off with BOQ preparation."
+    scope: "Simplex fire alarm system for a very large project, with 10 buildings covered so far.",
+    responsibilities: "Prepared the technical and shop drawing package from the system integrator side: device layouts, riser diagram, and device labeling and numbering, and carried out the fire alarm site survey."
+  },
+  {
+    id: "tiffany-mall",
+    category: "fire-alarm",
+    title: "Tiffany Mall",
+    location: "LC Zone",
+    role: "Fire Alarm Design & Shop Drawing Engineer",
+    subtitle: "Shopping Mall | Fire Alarm",
+    images: [
+      "assets/img/projects/tiffany-mall/1.jpg"
+    ],
+    systems: [
+      "Fire Alarm",
+      "Voltage Drop",
+      "Shop Drawings",
+      "Riser Diagram"
+    ],
+    scope: "Fire alarm system for a shopping mall, from quotation through site survey, design, and shop drawings.",
+    responsibilities: "Prepared the quotation and revised it based on voltage drop calculations and a better design approach, carried out the site survey, produced the design, shop drawings, and riser diagram, and prepared modifications to the fire alarm system."
+  },
+  {
+    id: "lake-view-mall",
+    category: "fire-alarm",
+    title: "Lake View Mall",
+    location: "LC Zone",
+    role: "Fire Alarm Design & Shop Drawing Engineer",
+    subtitle: "Shopping Mall | Fire Alarm",
+    images: [
+      "assets/img/projects/lake-view-mall/1.jpg"
+    ],
+    systems: [
+      "Fire Alarm",
+      "Voltage Drop",
+      "Shop Drawings",
+      "Riser Diagram"
+    ],
+    scope: "Fire alarm system for a shopping mall, covering site survey, design, and shop drawings.",
+    responsibilities: "Produced the fire alarm design, shop drawings, and riser diagram, carried out the site survey, and revised the quotation based on voltage drop calculations."
+  },
+  {
+    id: "presales-quotations",
+    category: "fire-alarm",
+    title: "Fire Alarm Presales",
+    location: "LC Zone",
+    role: "Presales Quotations",
+    subtitle: "Hotel, Hospital, Mosque and Building Projects",
+    images: [
+      "assets/img/projects/presales-quotations/1.svg"
+    ],
+    systems: [
+      "Quotations",
+      "Take-off",
+      "BOQ",
+      "Pricing"
+    ],
+    scope: "Fire alarm quotations for Marlin Inn Hotel, Wadi El Nile Hospital (Qaha), Al-Moayed Mosque, Saray Mosque, National Bank of Egypt Hospital, Masar (Fire Alarm and Public Address), Bue New Building, and Tiffany Mall.",
+    responsibilities: "Prepared the take-off, BOQ, and pricing for each quotation, and revised mall quotations based on voltage drop calculations."
   },
   {
     id: "bohar-khan",
@@ -54,7 +111,7 @@ window.PORTFOLIO_PROJECTS = [
     role: "CCTV Design Engineer",
     subtitle: "University Facility | CCTV System",
     images: [
-      "assets/img/projects/sadat-university/1.jpg"
+      "assets/img/projects/sadat-university/1.svg"
     ],
     systems: [
       "Hanwha CCTV",
@@ -62,27 +119,7 @@ window.PORTFOLIO_PROJECTS = [
       "DORI & Pixel Density",
       "NVR Sizing"
     ],
-    scope: "IP CCTV camera design for university spaces, including a seated lecture hall covered with Hanwha dome cameras on the corners and sides.",
-    responsibilities: "Designed the camera layout and coverage in a camera design tool, verified lens selection, mounting height, and pixel density against the target, and documented the design for the drawings and BOQ."
-  },
-
-{
-    id: "amro ",
-    category: "cctv",
-    title: "sara7a",
-    location: "LC Zone",
-    role: "CCTV Design Engineer",
-    subtitle: "University Facility | CCTV System",
-    images: [
-      "assets/img/projects/sadat-university/1.jpg"
-    ],
-    systems: [
-      "hikvision CCTV",
-      "Camera Layout",
-      "DORI & Pixel Density",
-      "NVR Sizing"
-    ],
-    scope: "IP CCTV camera design for university spaces, including a seated lecture hall covered with Hanwha dome cameras on the corners and sides.",
-    responsibilities: "Designed the camera layout and coverage in a camera design tool, verified lens selection, mounting height, and pixel density against the target, and documented the design for the drawings and BOQ."
+    scope: "IP CCTV camera design for university spaces, including a seated lecture hall covered with Hanwha dome cameras.",
+    responsibilities: "Designed the camera layout and coverage in a camera design tool, verified lens selection, mounting height, and pixel density against the target, and sized the NVR."
   }
 ];

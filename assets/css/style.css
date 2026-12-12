@@ -2023,3 +2023,63 @@ a {
     overflow-wrap: anywhere;
   }
 }
+
+/* Quotation display in project cards and the project modal */
+.project-tag-quote {
+  color: #0b1118;
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 800;
+}
+
+.modal-quote {
+  margin: 0;
+  padding: 12px 14px;
+  border-left: 4px solid var(--accent-dark);
+  border-radius: 0 10px 10px 0;
+  background: rgba(145, 212, 0, 0.12);
+  color: #1c2833;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.quotation-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quotation-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f4f7fa;
+  color: #1c2833;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.quotation-list li em {
+  flex: none;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(145, 212, 0, 0.22);
+  color: #3d6200;
+  font-size: 0.7rem;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 640px) {
+  .quotation-list {
+    grid-template-columns: 1fr;
+  }
+}

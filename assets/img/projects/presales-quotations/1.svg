@@ -3,6 +3,6 @@
   <rect width="1200" height="800" fill="url(#g)"/>
   <rect x="40" y="40" width="1120" height="720" rx="24" fill="none" stroke="#91d400" stroke-opacity=".45" stroke-width="3"/>
   <text x="600" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="78" fill="#91d400">Presales Quotations</text>
-  <text x="600" y="460" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" letter-spacing="4" fill="#cfd8e3">FIRE ALARM</text>
+  <text x="600" y="460" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="3" fill="#cfd8e3">FIRE ALARM &amp; PUBLIC ADDRESS</text>
   <text x="600" y="690" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#7d8a99">Replace with a project image (1.jpg) and update projects.js</text>
 </svg>

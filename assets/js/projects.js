@@ -4,6 +4,10 @@
   2. Put the photos inside it (1.jpg, 2.jpg, ...). The first image is the cover.
   3. Copy one block below, paste it at the end of the list, and edit the text.
   category must be one of: "fire-alarm", "pa", "cctv"
+
+  Optional fields:
+  quotation:  a short text about the quotation of this project (shown in a highlighted "Quotation" block)
+  quotations: a list like [{ name: "Project", system: "Fire Alarm" }] (shown as a clean list)
 */
 window.PORTFOLIO_PROJECTS = [
   {
@@ -19,12 +23,14 @@ window.PORTFOLIO_PROJECTS = [
     ],
     systems: [
       "Simplex Fire Alarm",
+      "Quantity Take-off",
+      "Voltage Drop",
+      "Loop Design",
       "Shop Drawings",
-      "Riser Diagrams",
-      "Site Survey"
+      "Riser Diagrams"
     ],
-    scope: "Simplex fire alarm system for a very large project, with 10 buildings covered so far.",
-    responsibilities: "Prepared the technical and shop drawing package from the system integrator side: device layouts, riser diagram, and device labeling and numbering, and carried out the fire alarm site survey."
+    scope: "Simplex fire alarm system for a very large multi-building project, with 10 buildings covered so far.",
+    responsibilities: "Prepared the technical and shop drawing package from the system integrator side: device layouts, riser diagram, and device labeling and numbering. Did the quantity take-off and the voltage drop calculations, re-divided the loops together with the existing devices, and carried out the fire alarm site survey."
   },
   {
     id: "tiffany-mall",
@@ -38,12 +44,14 @@ window.PORTFOLIO_PROJECTS = [
     ],
     systems: [
       "Fire Alarm",
+      "Quantity Take-off",
       "Voltage Drop",
       "Shop Drawings",
       "Riser Diagram"
     ],
     scope: "Fire alarm system for a shopping mall, from quotation through site survey, design, and shop drawings.",
-    responsibilities: "Prepared the quotation and revised it based on voltage drop calculations and a better design approach, carried out the site survey, produced the design, shop drawings, and riser diagram, and prepared modifications to the fire alarm system."
+    responsibilities: "Carried out the site survey and produced the fire alarm design and shop drawings, including the riser diagram and the title block layout. Did the quantity take-off and the voltage drop calculations, and prepared modifications to the fire alarm system design and drawings.",
+    quotation: "Prepared the fire alarm quotation as a presales engineer, then revised it based on voltage drop calculations and a better design approach."
   },
   {
     id: "lake-view-mall",
@@ -57,31 +65,44 @@ window.PORTFOLIO_PROJECTS = [
     ],
     systems: [
       "Fire Alarm",
+      "Quantity Take-off",
       "Voltage Drop",
       "Shop Drawings",
       "Riser Diagram"
     ],
     scope: "Fire alarm system for a shopping mall, covering site survey, design, and shop drawings.",
-    responsibilities: "Produced the fire alarm design, shop drawings, and riser diagram, carried out the site survey, and revised the quotation based on voltage drop calculations."
+    responsibilities: "Produced the fire alarm design, shop drawings, and riser diagram, did the quantity take-off, and carried out the site survey.",
+    quotation: "Revised the quotation based on voltage drop calculations."
   },
   {
     id: "presales-quotations",
     category: "fire-alarm",
-    title: "Fire Alarm Presales",
+    title: "Presales Quotations",
     location: "LC Zone",
-    role: "Presales Quotations",
-    subtitle: "Hotel, Hospital, Mosque and Building Projects",
+    role: "Presales & Quotations",
+    subtitle: "Fire Alarm and Public Address | 8 Quotations",
     images: [
       "assets/img/projects/presales-quotations/1.svg"
     ],
     systems: [
-      "Quotations",
+      "Fire Alarm",
+      "Public Address",
       "Take-off",
       "BOQ",
       "Pricing"
     ],
-    scope: "Fire alarm quotations for Marlin Inn Hotel, Wadi El Nile Hospital (Qaha), Al-Moayed Mosque, Saray Mosque, National Bank of Egypt Hospital, Masar (Fire Alarm and Public Address), Bue New Building, and Tiffany Mall.",
-    responsibilities: "Prepared the take-off, BOQ, and pricing for each quotation, and revised mall quotations based on voltage drop calculations."
+    scope: "Presales quotations for 8 projects across Fire Alarm and Public Address systems.",
+    responsibilities: "Did the quantity take-off, prepared the BOQ and the pricing, and adjusted the BOQ to the best solution so that each offer goes out at the best price.",
+    quotations: [
+      { name: "Marlin Inn Hotel", system: "Fire Alarm" },
+      { name: "Wadi El Nile Hospital (Qaha)", system: "Fire Alarm" },
+      { name: "Al-Moayed Mosque", system: "Fire Alarm" },
+      { name: "National Bank of Egypt Hospital", system: "Fire Alarm" },
+      { name: "Bue New Building", system: "Fire Alarm" },
+      { name: "Tiffany Mall", system: "Fire Alarm" },
+      { name: "Masar", system: "Fire Alarm + PA" },
+      { name: "Saray Mosque", system: "Public Address" }
+    ]
   },
   {
     id: "bohar-khan",
@@ -96,12 +117,14 @@ window.PORTFOLIO_PROJECTS = [
     ],
     systems: [
       "Public Address",
-      "Outdoor Sound",
+      "TOA Analog",
+      "Zenitel IP",
       "Speaker Coverage Design",
+      "Shop Drawings",
       "BOQ"
     ],
     scope: "Outdoor public address system for a large circular plaza, delivering background music and announcements with even coverage at the farthest listening point.",
-    responsibilities: "Designed the speaker layout and coverage plan in AutoCAD, selected the speakers (TOA) with the lowest speaker count for the required sound level, and prepared the BOQ."
+    responsibilities: "Designed the speaker layout and coverage plan in AutoCAD in two versions, TOA (analog) and Zenitel (IP), and compared them on every aspect to choose the best solution. Selected the speakers and prepared the BOQ."
   },
   {
     id: "sadat-university",
@@ -114,12 +137,13 @@ window.PORTFOLIO_PROJECTS = [
       "assets/img/projects/sadat-university/1.jpg"
     ],
     systems: [
-      "Hanwha CCTV",
-      "Camera Layout",
-      "DORI & Pixel Density",
-      "NVR Sizing"
+      "Hikvision CCTV",
+      "Heat Map & Coverage",
+      "Shop Drawings",
+      "NVR & Storage",
+      "Camera Take-off"
     ],
-    scope: "IP CCTV camera design for university spaces, including a seated lecture hall covered with Hanwha dome cameras.",
-    responsibilities: "Designed the camera layout and coverage in a camera design tool, verified lens selection, mounting height, and pixel density against the target, and sized the NVR."
+    scope: "IP CCTV system for a university facility with Hikvision cameras, including a large seated hall, with a heat map and coverage study of the space.",
+    responsibilities: "Did the heat map and coverage study for the Hikvision cameras, prepared the AutoCAD shop drawings of the cameras with all the connections, and chose the best connection solution. Calculated the NVR and the SATA storage, and did the camera quantity take-off."
   }
 ];

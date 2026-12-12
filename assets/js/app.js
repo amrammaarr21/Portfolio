@@ -67,7 +67,8 @@
   }
 
   function projectCard(project) {
-    const visibleTags = project.systems.slice(0, 4);
+    const hasQuotation = Boolean(project.quotation || (project.quotations && project.quotations.length));
+    const visibleTags = project.systems.slice(0, hasQuotation ? 3 : 4);
     const projectImages = getProjectImages(project);
     const coverImage = projectImages[0];
     return `
@@ -85,6 +86,7 @@
           <h3>${escapeHtml(project.title)}</h3>
           <p class="project-location">${escapeHtml(project.location)}</p>
           <div class="project-tags">
+            ${hasQuotation ? '<span class="project-tag project-tag-quote">Quotation</span>' : ""}
             ${visibleTags.map((tag) => `<span class="project-tag">${escapeHtml(tag)}</span>`).join("")}
           </div>
           <button class="project-open" type="button" data-project-id="${escapeHtml(project.id)}">
@@ -322,6 +324,22 @@
     tags.innerHTML = project.systems.map((tag) => `<span>${escapeHtml(tag)}</span>`).join("");
     scope.textContent = project.scope;
     responsibilities.textContent = project.responsibilities;
+
+    const quoteWrap = document.getElementById("modal-quote-wrap");
+    const quoteText = document.getElementById("modal-quote");
+    const quotationsWrap = document.getElementById("modal-quotations-wrap");
+    const quotationsList = document.getElementById("modal-quotations");
+    if (quoteWrap && quoteText) {
+      quoteWrap.hidden = !project.quotation;
+      quoteText.textContent = project.quotation || "";
+    }
+    if (quotationsWrap && quotationsList) {
+      const items = project.quotations || [];
+      quotationsWrap.hidden = !items.length;
+      quotationsList.innerHTML = items
+        .map((item) => `<li><span>${escapeHtml(item.name)}</span><em>${escapeHtml(item.system)}</em></li>`)
+        .join("");
+    }
 
     modal.showModal();
     document.body.classList.add("modal-open");

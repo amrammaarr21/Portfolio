@@ -2083,3 +2083,17 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Hero photo on a white background */
+.hero .portrait-shell {
+  background: #ffffff;
+}
+
+.hero .portrait-shell::before {
+  background: linear-gradient(to top, rgba(4, 8, 12, 0.1), transparent 35%);
+}
+
+.hero .portrait-shell img {
+  filter: none;
+}

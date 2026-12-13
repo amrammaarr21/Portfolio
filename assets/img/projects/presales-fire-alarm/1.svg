@@ -1,8 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#162230"/><stop offset="1" stop-color="#0b1118"/></linearGradient></defs>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18283a"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".38" r=".5"><stop offset="0" stop-color="#91d400" stop-opacity=".22"/><stop offset="1" stop-color="#91d400" stop-opacity="0"/></radialGradient>
+  </defs>
   <rect width="1200" height="800" fill="url(#g)"/>
-  <rect x="40" y="40" width="1120" height="720" rx="24" fill="none" stroke="#91d400" stroke-opacity=".45" stroke-width="3"/>
-  <text x="600" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="70" fill="#91d400">Fire Alarm Presales</text>
-  <text x="600" y="460" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="3" fill="#cfd8e3">PRESALES QUOTATIONS</text>
-  <text x="600" y="690" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#7d8a99">Replace with a project image (1.jpg) and update projects.js</text>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <g transform="translate(600 285)" fill="none" stroke="#91d400" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-85" y="-115" width="170" height="215" rx="18" fill="#0f1b28"/>
+    <path d="M-48 -62 H48 M-48 -28 H48 M-48 6 H14"/>
+    <circle cx="52" cy="62" r="30" fill="#0b1118"/>
+    <path d="M38 62 l10 10 l19 -22"/>
+  </g>
+  <text x="600" y="505" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="66" fill="#ffffff">Fire Alarm Presales</text>
+  <text x="600" y="570" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30" letter-spacing="5" fill="#91d400">7 QUOTATIONS</text>
+  <text x="600" y="690" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="4" fill="#7d8a99">TAKE-OFF  ·  BOQ  ·  PRICING</text>
 </svg>

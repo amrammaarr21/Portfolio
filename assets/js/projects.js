@@ -22,35 +22,34 @@ window.PORTFOLIO_PROJECTS = [
       "assets/img/projects/golden-gate/2.jpg"
     ],
     systems: [
-      "Simplex Fire Alarm",
-      "Quantity Take-off",
-      "Voltage Drop",
-      "Loop Design",
+      "Fire Alarm",
       "Shop Drawings",
-      "Riser Diagrams"
+      "Riser Diagrams",
+      "Quantity Take-off",
+      "Voltage Drop Calc"
     ],
     scope: "Simplex fire alarm system for a very large multi-building project, with 10 buildings covered so far.",
-    responsibilities: "Prepared the technical and shop drawing package from the system integrator side: device layouts, riser diagram, and device labeling and numbering. Did the quantity take-off and the voltage drop calculations, re-divided the loops together with the existing devices, and carried out the fire alarm site survey."
+    responsibilities: "Prepared the technical and shop drawing package from the system integrator side: device layouts, riser diagram, and device labeling and numbering. Did the quantity take-off and the voltage drop calculations, did the loop design by re-dividing the loops together with the existing devices, and carried out the fire alarm site survey."
   },
   {
     id: "tiffany-mall",
     category: "fire-alarm",
     title: "Tiffany Mall",
     location: "LC Zone",
-    role: "Fire Alarm Design & Shop Drawing Engineer",
+    role: "Technical & Shop Drawing Engineer",
     subtitle: "Shopping Mall | Fire Alarm",
     images: [
       "assets/img/projects/tiffany-mall/1.jpg"
     ],
     systems: [
       "Fire Alarm",
-      "Quantity Take-off",
-      "Voltage Drop",
       "Shop Drawings",
-      "Riser Diagram"
+      "Riser Diagrams",
+      "Quantity Take-off",
+      "Voltage Drop Calc"
     ],
     scope: "Fire alarm system for a shopping mall, from quotation through site survey, design, and shop drawings.",
-    responsibilities: "Carried out the site survey and produced the fire alarm design and shop drawings, including the riser diagram and the title block layout. Did the quantity take-off and the voltage drop calculations, and prepared modifications to the fire alarm system design and drawings.",
+    responsibilities: "Carried out the site survey and produced the fire alarm design and shop drawings, including the riser diagram and the title block layout. Did the quantity take-off, the voltage drop calculations, and the loop design, and prepared modifications to the fire alarm system design and drawings.",
     quotation: "Prepared the fire alarm quotation as a presales engineer, then revised it based on voltage drop calculations and a better design approach."
   },
   {
@@ -58,20 +57,20 @@ window.PORTFOLIO_PROJECTS = [
     category: "fire-alarm",
     title: "Lake View Mall",
     location: "LC Zone",
-    role: "Fire Alarm Design & Shop Drawing Engineer",
+    role: "Technical & Shop Drawing Engineer",
     subtitle: "Shopping Mall | Fire Alarm",
     images: [
       "assets/img/projects/lake-view-mall/1.jpg"
     ],
     systems: [
       "Fire Alarm",
-      "Quantity Take-off",
-      "Voltage Drop",
       "Shop Drawings",
-      "Riser Diagram"
+      "Riser Diagrams",
+      "Quantity Take-off",
+      "Voltage Drop Calc"
     ],
     scope: "Fire alarm system for a shopping mall, covering site survey, design, and shop drawings.",
-    responsibilities: "Produced the fire alarm design, shop drawings, and riser diagram, did the quantity take-off, and carried out the site survey.",
+    responsibilities: "Produced the fire alarm design, shop drawings, and riser diagram, did the quantity take-off and the loop design, and carried out the site survey.",
     quotation: "Revised the quotation based on voltage drop calculations."
   },
   {
@@ -110,14 +109,12 @@ window.PORTFOLIO_PROJECTS = [
     ],
     systems: [
       "Public Address",
-      "TOA Analog",
-      "Zenitel IP",
       "Speaker Coverage Design",
       "Shop Drawings",
       "BOQ"
     ],
     scope: "Outdoor public address system for a large circular plaza, delivering background music and announcements with even coverage at the farthest listening point.",
-    responsibilities: "Designed the speaker layout and coverage plan in AutoCAD in two versions, TOA (analog) and Zenitel (IP), and compared them on every aspect to choose the best solution. Selected the speakers and prepared the BOQ."
+    responsibilities: "Designed the speaker layout and coverage plan in AutoCAD in two versions, TOA (analog) and Zenitel (IP), and compared them on every aspect to choose the best solution. Selected the speakers, prepared the shop drawings and the riser diagram, and prepared the BOQ."
   },
   {
     id: "presales-public-address",
@@ -148,13 +145,13 @@ window.PORTFOLIO_PROJECTS = [
       "assets/img/projects/sadat-university/1.jpg"
     ],
     systems: [
-      "Hikvision CCTV",
+      "CCTV",
       "Heat Map & Coverage",
       "Shop Drawings",
       "NVR & Storage",
       "Camera Take-off"
     ],
-    scope: "IP CCTV system for a university facility with Hikvision cameras, including a large seated hall, with a heat map and coverage study of the space.",
+    scope: "IP CCTV system for a university facility, including a large seated hall, with a heat map and coverage study of the space.",
     responsibilities: "Did the heat map and coverage study for the Hikvision cameras, prepared the AutoCAD shop drawings of the cameras with all the connections, and chose the best connection solution. Calculated the NVR and the SATA storage, and did the camera quantity take-off."
   },
   {

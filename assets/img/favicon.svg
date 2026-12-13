@@ -1,5 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#0b1118"/>
-  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#91d400" stroke-width="2"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="#91d400">AA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Robot logo">
+  <style>
+    .float { animation: float 2.6s ease-in-out infinite; }
+    .shadow { transform-box: fill-box; transform-origin: center; animation: shadow 2.6s ease-in-out infinite; }
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    .l1 { animation: light 1.8s infinite; }
+    .l2 { animation: light 1.8s 0.6s infinite; }
+    .l3 { animation: light 1.8s 1.2s infinite; }
+    .armL { transform-box: fill-box; transform-origin: 100% 0%; animation: waveL 2.6s ease-in-out infinite; }
+    .armR { transform-box: fill-box; transform-origin: 0% 0%; animation: waveR 2.6s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+    @keyframes shadow { 0%, 100% { transform: scale(1); opacity: .38; } 50% { transform: scale(.78); opacity: .2; } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    @keyframes light { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+    @keyframes waveL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(12deg); } }
+    @keyframes waveR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-12deg); } }
+  </style>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="#0b1118" stroke="#91d400" stroke-width="2"/>
+  <ellipse class="shadow" cx="32" cy="56" rx="11" ry="2.2" fill="#91d400"/>
+  <g class="float">
+    <g class="armL" fill="none" stroke="#cfd8d2" stroke-width="2.4" stroke-linecap="round">
+      <path d="M22.5 38 Q16.5 40.5 15.5 45"/>
+      <circle cx="15.5" cy="47" r="2.1" stroke-width="1.8"/>
+    </g>
+    <g class="armR" fill="none" stroke="#cfd8d2" stroke-width="2.4" stroke-linecap="round">
+      <path d="M41.5 38 Q47.5 40.5 48.5 45"/>
+      <circle cx="48.5" cy="47" r="2.1" stroke-width="1.8"/>
+    </g>
+    <path d="M22 36 Q22 30 32 30 Q42 30 42 36 L45 47 Q45 50.5 32 50.5 Q19 50.5 19 47 Z" fill="#cfd8d2"/>
+    <path d="M20.6 41.5 Q32 45.5 43.4 41.5 L44.3 44.5 Q32 49 19.7 44.5 Z" fill="#91d400"/>
+    <rect x="17" y="17" width="30" height="19" rx="8" fill="#e8eeea"/>
+    <rect x="20" y="20" width="24" height="13" rx="6" fill="#9db4b0"/>
+    <ellipse class="eye" cx="28" cy="26.5" rx="1.4" ry="2.6" fill="#263238"/>
+    <ellipse class="eye" cx="36" cy="26.5" rx="1.4" ry="2.6" fill="#263238"/>
+    <path d="M26 17 a6 5 0 0 1 12 0 z" fill="#e8eeea"/>
+    <circle class="l1" cx="29" cy="13.6" r="1.1" fill="#6fd36f"/>
+    <circle class="l2" cx="32" cy="13.1" r="1.1" fill="#f2c94c"/>
+    <circle class="l3" cx="35" cy="13.6" r="1.1" fill="#eb5757"/>
+  </g>
 </svg>

@@ -25,6 +25,8 @@ window.PORTFOLIO_PROJECTS = [
       "Fire Alarm",
       "Shop Drawings",
       "Riser Diagrams",
+      "Layouts",
+      "Title Block Layouts",
       "Quantity Take-off",
       "Voltage Drop Calc"
     ],
@@ -45,6 +47,8 @@ window.PORTFOLIO_PROJECTS = [
       "Fire Alarm",
       "Shop Drawings",
       "Riser Diagrams",
+      "Layouts",
+      "Title Block Layouts",
       "Quantity Take-off",
       "Voltage Drop Calc"
     ],
@@ -66,6 +70,8 @@ window.PORTFOLIO_PROJECTS = [
       "Fire Alarm",
       "Shop Drawings",
       "Riser Diagrams",
+      "Layouts",
+      "Title Block Layouts",
       "Quantity Take-off",
       "Voltage Drop Calc"
     ],

@@ -2025,13 +2025,6 @@ a {
 }
 
 /* Quotation display in project cards and the project modal */
-.project-tag-quote {
-  color: #0b1118;
-  background: var(--accent);
-  border-color: var(--accent);
-  font-weight: 800;
-}
-
 .modal-quote {
   margin: 0;
   padding: 12px 14px;

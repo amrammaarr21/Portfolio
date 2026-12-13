@@ -69,7 +69,7 @@
 
   function projectCard(project) {
     const hasQuotation = Boolean(project.quotation || (project.quotations && project.quotations.length));
-    const visibleTags = project.systems.slice(0, hasQuotation ? 3 : 4);
+    const visibleTags = project.systems.slice(0, hasQuotation ? 5 : 6);
     const projectImages = getProjectImages(project);
     const coverImage = projectImages[0];
     return `
